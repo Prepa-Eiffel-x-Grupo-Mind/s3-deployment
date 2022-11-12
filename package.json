@@ -5,10 +5,12 @@
     "s3-html": "bin/s3-html.js"
   },
   "scripts": {
+    "sync": "rm -rf project && git clone git@github.com:Prepa-Eiffel-x-Grupo-Mind/the-cathedral.git project",
     "build": "tsc",
     "watch": "tsc -w",
     "test": "jest",
-    "cdk": "cdk"
+    "cdk": "cdk",
+    "deploy": "yarn sync && cdk deploy"
   },
   "devDependencies": {
     "@types/jest": "^27.5.2",
